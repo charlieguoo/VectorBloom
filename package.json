@@ -1,0 +1,30 @@
+{
+  "name": "nightowl-lab",
+  "version": "0.1.0",
+  "description": "A solo night-owl toolkit for generating believable personal project briefs.",
+  "main": "dist/index.js",
+  "bin": {
+    "nightowl": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint .",
+    "test": "npm run lint",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "project-generator",
+    "solo",
+    "night-owl"
+  ],
+  "author": "charlieguoo",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "@typescript-eslint/eslint-plugin": "^7.1.1",
+    "@typescript-eslint/parser": "^7.1.1",
+    "eslint": "^8.0.0",
+    "eslint-config-standard-with-typescript": "^24.0.0",
+    "typescript": "^5.0.0"
+  }
+}
