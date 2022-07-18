@@ -1,4 +1,5 @@
 import { ideaSeeds } from '../data/ideas';
+import { storyHooks } from '../data/storyHooks';
 import { Domain, IdeaSeed, ProjectBrief } from '../types';
 
 const durationNotes = [
@@ -53,7 +54,8 @@ function buildWhy(seed: IdeaSeed): string {
 
 function buildStoryPrompt(seed: IdeaSeed): string {
   const duration = pickRandom(durationNotes);
-  return `Narrate the night when you followed the constraint (“${seed.constraint}”) and used ${seed.stack} to finish ${duration.toLowerCase()}`;
+  const hook = pickRandom(storyHooks);
+  return `Narrate the night when you followed the constraint (“${seed.constraint}”) and used ${seed.stack} to finish ${duration.toLowerCase()} ${hook}.`;
 }
 
 export function craftBrief(seedOverride?: IdeaSeed): ProjectBrief {
