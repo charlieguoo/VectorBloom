@@ -19,3 +19,8 @@ NightOwl Lab is a solo studio-grade toolkit for crafting personal side projects 
 4. Keep adding data packs so the generator never reuses the same niche twice.
 
 NightOwl Lab will keep expanding over time with new idea families, human-like reasoning, and a confident CLI voice. Expect each commit to feel like a short nightly session—the project grows step by step rather than all at once.
+
+## Quick Start
+- Run `npm install` then `npm run build` to compile the TypeScript sources.
+- Use `npx nightowl -n 3 --mode=summary` to print three briefs, or drop into `docs/usage.md` for the full option list.
+- Refer to `samples/example-brief.md` for what a generated brief looks like when rendered as Markdown.
